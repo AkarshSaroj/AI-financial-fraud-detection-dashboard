@@ -6,7 +6,7 @@
 import matplotlib.pyplot as plt
 import pandas as pd
 
-from _charts import BLUE, GREY, INK, MUTED, bars
+from _charts import BLUE, GREY, MUTED, bars
 from _common import FIGURES, OUTPUTS
 
 RESULTS = OUTPUTS / "results"

@@ -18,7 +18,7 @@ from _common import OUTPUTS
 SRC = OUTPUTS / "tableau"
 TWBX = SRC / "Zuvopay_fraud_dashboards.twbx"
 PACKED_DIR, PACKED_EXTRACT_DIR = "Data/tableau", "Data/Extracts"
-BLUE, GREY, DARK, TEXT2, ORANGE, AQUA = "#257de0", "#c9c9c9", "#333333", "#666666", "#f47230", "#00b894"
+BLUE, GREY, TEXT2, ORANGE, AQUA = "#257de0", "#c9c9c9", "#666666", "#f47230", "#00b894"
 W, H = 1366, 768
 PCT1, PCT2, PCT0, NUM3 = "p0.0%", "p0.00%", "p0%", "n#,##0.000"
 

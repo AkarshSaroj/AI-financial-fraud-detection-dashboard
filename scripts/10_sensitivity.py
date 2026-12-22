@@ -9,7 +9,6 @@ The model is not changed.
 import copy
 
 import joblib
-import numpy as np
 import pandas as pd
 
 from _common import OUTPUTS, PROCESSED, load_config

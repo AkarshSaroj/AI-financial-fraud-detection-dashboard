@@ -12,7 +12,7 @@ from sklearn.isotonic import IsotonicRegression
 from sklearn.linear_model import LogisticRegression
 
 from _common import PROCESSED, load_config
-from _methods import LIGHTGBM, LOGISTIC, MODEL_DIR, RULES, all_scores, fingerprints, logit
+from _methods import LOGISTIC, MODEL_DIR, RULES, all_scores, fingerprints, logit
 from _policies import apply_policy, set_cutoffs
 from _policy import genuine_interruption, simulated_cost
 

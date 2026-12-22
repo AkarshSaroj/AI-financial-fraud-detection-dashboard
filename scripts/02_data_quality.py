@@ -61,7 +61,7 @@ key = ["card2", "addr1", "dist1", "dist2", "P_emaildomain", "R_emaildomain", "D1
 save("missing_key_columns", miss[miss["column"].isin(key)].round(4))
 
 # 3. Amounts ----------------------------------------------------------------------------------------
-save("amounts", con.sql(f"""
+save("amounts", con.sql("""
     SELECT count(*) FILTER (TransactionAmt <= 0) AS zero_or_negative,
            min(TransactionAmt) AS min_usd, median(TransactionAmt) AS median_usd,
            quantile_cont(TransactionAmt, 0.99) AS p99_usd, quantile_cont(TransactionAmt, 0.999) AS p999_usd,
