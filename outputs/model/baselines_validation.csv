@@ -1,0 +1,5 @@
+method,transactions,fraud,fraud_rate,pr_auc,roc_auc,precision_at_capacity,recall_at_capacity,value_caught_at_capacity,recall_at_interruption_cap
+Rules score,65528.0,2463.0,0.0376,0.1287,0.7362,0.2798,0.0735,0.0363,0.1516
+"Old v1 method (Isolation Forest, amount only)",65528.0,2463.0,0.0376,0.0506,0.5915,0.0402,0.0106,0.1134,0.0459
+"Isolation Forest, many features",65528.0,2463.0,0.0376,0.0535,0.6018,0.0912,0.024,0.0284,0.0434
+Logistic regression,65528.0,2463.0,0.0376,0.4833,0.8699,0.7975,0.2095,0.1162,0.4564

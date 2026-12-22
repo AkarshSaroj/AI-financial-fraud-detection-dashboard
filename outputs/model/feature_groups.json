@@ -1,0 +1,1539 @@
+{
+ "amount_log": {
+  "group": "amount",
+  "note": "Log of the amount in USD",
+  "levels": null
+ },
+ "amount_cents": {
+  "group": "amount",
+  "note": "Cents part of the amount",
+  "levels": null
+ },
+ "amount_over_2_decimals": {
+  "group": "amount",
+  "note": "1 if the amount has more than two decimals (may be converted currency)",
+  "levels": null
+ },
+ "relative_hour": {
+  "group": "time",
+  "note": "Hour within the relative day (not clock time)",
+  "levels": null
+ },
+ "relative_weekday": {
+  "group": "time",
+  "note": "Position within a 7-day cycle (not a known weekday)",
+  "levels": null
+ },
+ "cust_seconds_since_last": {
+  "group": "customer history",
+  "note": "Seconds since the previous payment by this estimated customer",
+  "levels": null
+ },
+ "cust_count_1h": {
+  "group": "customer history",
+  "note": "Earlier payments by this estimated customer in the last 1h",
+  "levels": null
+ },
+ "cust_count_24h": {
+  "group": "customer history",
+  "note": "Earlier payments by this estimated customer in the last 24h",
+  "levels": null
+ },
+ "cust_count_7d": {
+  "group": "customer history",
+  "note": "Earlier payments by this estimated customer in the last 7d",
+  "levels": null
+ },
+ "cust_count_30d": {
+  "group": "customer history",
+  "note": "Earlier payments by this estimated customer in the last 30d",
+  "levels": null
+ },
+ "cust_amount_mean_30d": {
+  "group": "customer history",
+  "note": "Average earlier amount of this estimated customer, last 30 days",
+  "levels": null
+ },
+ "cust_amount_std_30d": {
+  "group": "customer history",
+  "note": "Spread of earlier amounts of this estimated customer, last 30 days",
+  "levels": null
+ },
+ "cust_amount_vs_mean": {
+  "group": "customer history",
+  "note": "This amount divided by the estimated customer's earlier average",
+  "levels": null
+ },
+ "cust_amount_z": {
+  "group": "customer history",
+  "note": "How unusual this amount is for this estimated customer",
+  "levels": null
+ },
+ "card_seconds_since_last": {
+  "group": "card history",
+  "note": "Seconds since the previous payment by this card number (card1)",
+  "levels": null
+ },
+ "card_count_1h": {
+  "group": "card history",
+  "note": "Earlier payments by this card number (card1) in the last 1h",
+  "levels": null
+ },
+ "card_count_24h": {
+  "group": "card history",
+  "note": "Earlier payments by this card number (card1) in the last 24h",
+  "levels": null
+ },
+ "card_count_7d": {
+  "group": "card history",
+  "note": "Earlier payments by this card number (card1) in the last 7d",
+  "levels": null
+ },
+ "card_count_30d": {
+  "group": "card history",
+  "note": "Earlier payments by this card number (card1) in the last 30d",
+  "levels": null
+ },
+ "card_amount_mean_30d": {
+  "group": "card history",
+  "note": "Average earlier amount of this card number (card1), last 30 days",
+  "levels": null
+ },
+ "card_amount_std_30d": {
+  "group": "card history",
+  "note": "Spread of earlier amounts of this card number (card1), last 30 days",
+  "levels": null
+ },
+ "card_amount_vs_mean": {
+  "group": "card history",
+  "note": "This amount divided by the card number (card1)'s earlier average",
+  "levels": null
+ },
+ "card_amount_z": {
+  "group": "card history",
+  "note": "How unusual this amount is for this card number (card1)",
+  "levels": null
+ },
+ "cust_same_amount_30d": {
+  "group": "customer history",
+  "note": "Earlier payments of exactly this amount by the customer, 30 days",
+  "levels": null
+ },
+ "first_seen_customer": {
+  "group": "first seen",
+  "note": "1 if first time in the data: customer",
+  "levels": null
+ },
+ "first_seen_card": {
+  "group": "first seen",
+  "note": "1 if first time in the data: card",
+  "levels": null
+ },
+ "first_seen_card_address": {
+  "group": "first seen",
+  "note": "1 if first time in the data: card + address",
+  "levels": null
+ },
+ "first_seen_card_email": {
+  "group": "first seen",
+  "note": "1 if first time in the data: card + email",
+  "levels": null
+ },
+ "first_seen_customer_email": {
+  "group": "first seen",
+  "note": "1 if first time in the data: customer + email",
+  "levels": null
+ },
+ "first_seen_customer_device": {
+  "group": "first seen",
+  "note": "1 if first time in the data: customer + device",
+  "levels": null
+ },
+ "ProductCD": {
+  "group": "product and card",
+  "note": "Product code (meaning not disclosed)",
+  "levels": [
+   "C",
+   "H",
+   "R",
+   "S",
+   "W",
+   "other"
+  ]
+ },
+ "card4": {
+  "group": "product and card",
+  "note": "Card network",
+  "levels": [
+   "american express",
+   "discover",
+   "mastercard",
+   "visa",
+   "other"
+  ]
+ },
+ "card6": {
+  "group": "product and card",
+  "note": "Card type",
+  "levels": [
+   "charge card",
+   "credit",
+   "debit",
+   "debit or credit",
+   "other"
+  ]
+ },
+ "card2": {
+  "group": "product and card",
+  "note": "Vesta card, address or distance field",
+  "levels": null
+ },
+ "card3": {
+  "group": "product and card",
+  "note": "Vesta card, address or distance field",
+  "levels": null
+ },
+ "card5": {
+  "group": "product and card",
+  "note": "Vesta card, address or distance field",
+  "levels": null
+ },
+ "addr1": {
+  "group": "product and card",
+  "note": "Vesta card, address or distance field",
+  "levels": null
+ },
+ "addr2": {
+  "group": "product and card",
+  "note": "Vesta card, address or distance field",
+  "levels": null
+ },
+ "dist1": {
+  "group": "product and card",
+  "note": "Vesta card, address or distance field",
+  "levels": null
+ },
+ "dist2": {
+  "group": "product and card",
+  "note": "Vesta card, address or distance field",
+  "levels": null
+ },
+ "P_emaildomain": {
+  "group": "email",
+  "note": "Purchaser email domain",
+  "levels": [
+   "anonymous.com",
+   "aol.com",
+   "att.net",
+   "bellsouth.net",
+   "charter.net",
+   "comcast.net",
+   "cox.net",
+   "earthlink.net",
+   "gmail.com",
+   "hotmail.com",
+   "icloud.com",
+   "live.com",
+   "live.com.mx",
+   "mac.com",
+   "mail.com",
+   "me.com",
+   "msn.com",
+   "optonline.net",
+   "outlook.com",
+   "rocketmail.com",
+   "sbcglobal.net",
+   "verizon.net",
+   "yahoo.com",
+   "yahoo.com.mx",
+   "ymail.com",
+   "other"
+  ]
+ },
+ "R_emaildomain": {
+  "group": "email",
+  "note": "Recipient email domain",
+  "levels": [
+   "anonymous.com",
+   "aol.com",
+   "att.net",
+   "bellsouth.net",
+   "comcast.net",
+   "cox.net",
+   "gmail.com",
+   "hotmail.com",
+   "hotmail.es",
+   "hotmail.fr",
+   "icloud.com",
+   "live.com",
+   "live.com.mx",
+   "mac.com",
+   "me.com",
+   "msn.com",
+   "optonline.net",
+   "outlook.com",
+   "outlook.es",
+   "prodigy.net.mx",
+   "sbcglobal.net",
+   "verizon.net",
+   "yahoo.com",
+   "yahoo.com.mx",
+   "ymail.com",
+   "other"
+  ]
+ },
+ "same_email_domain": {
+  "group": "email",
+  "note": "1 if purchaser and recipient email domains match",
+  "levels": null
+ },
+ "M1": {
+  "group": "match flags",
+  "note": "Vesta match flag, 1 = match",
+  "levels": null
+ },
+ "M2": {
+  "group": "match flags",
+  "note": "Vesta match flag, 1 = match",
+  "levels": null
+ },
+ "M3": {
+  "group": "match flags",
+  "note": "Vesta match flag, 1 = match",
+  "levels": null
+ },
+ "M4": {
+  "group": "match flags",
+  "note": "Vesta match flag (M0, M1, M2)",
+  "levels": [
+   "M0",
+   "M1",
+   "M2",
+   "other"
+  ]
+ },
+ "M5": {
+  "group": "match flags",
+  "note": "Vesta match flag, 1 = match",
+  "levels": null
+ },
+ "M6": {
+  "group": "match flags",
+  "note": "Vesta match flag, 1 = match",
+  "levels": null
+ },
+ "M7": {
+  "group": "match flags",
+  "note": "Vesta match flag, 1 = match",
+  "levels": null
+ },
+ "M8": {
+  "group": "match flags",
+  "note": "Vesta match flag, 1 = match",
+  "levels": null
+ },
+ "M9": {
+  "group": "match flags",
+  "note": "Vesta match flag, 1 = match",
+  "levels": null
+ },
+ "C1": {
+  "group": "C counts",
+  "note": "Vesta count, exact meaning masked",
+  "levels": null
+ },
+ "C2": {
+  "group": "C counts",
+  "note": "Vesta count, exact meaning masked",
+  "levels": null
+ },
+ "C3": {
+  "group": "C counts",
+  "note": "Vesta count, exact meaning masked",
+  "levels": null
+ },
+ "C4": {
+  "group": "C counts",
+  "note": "Vesta count, exact meaning masked",
+  "levels": null
+ },
+ "C5": {
+  "group": "C counts",
+  "note": "Vesta count, exact meaning masked",
+  "levels": null
+ },
+ "C6": {
+  "group": "C counts",
+  "note": "Vesta count, exact meaning masked",
+  "levels": null
+ },
+ "C7": {
+  "group": "C counts",
+  "note": "Vesta count, exact meaning masked",
+  "levels": null
+ },
+ "C8": {
+  "group": "C counts",
+  "note": "Vesta count, exact meaning masked",
+  "levels": null
+ },
+ "C9": {
+  "group": "C counts",
+  "note": "Vesta count, exact meaning masked",
+  "levels": null
+ },
+ "C10": {
+  "group": "C counts",
+  "note": "Vesta count, exact meaning masked",
+  "levels": null
+ },
+ "C11": {
+  "group": "C counts",
+  "note": "Vesta count, exact meaning masked",
+  "levels": null
+ },
+ "C12": {
+  "group": "C counts",
+  "note": "Vesta count, exact meaning masked",
+  "levels": null
+ },
+ "C13": {
+  "group": "C counts",
+  "note": "Vesta count, exact meaning masked",
+  "levels": null
+ },
+ "C14": {
+  "group": "C counts",
+  "note": "Vesta count, exact meaning masked",
+  "levels": null
+ },
+ "D1": {
+  "group": "D gaps",
+  "note": "Vesta gap in days, behaves like account age",
+  "levels": null
+ },
+ "D2": {
+  "group": "D gaps",
+  "note": "Vesta gap in days, exact meaning masked",
+  "levels": null
+ },
+ "D1_minus_D2": {
+  "group": "D gaps",
+  "note": "Account age minus D2, in days",
+  "levels": null
+ },
+ "D3": {
+  "group": "D gaps",
+  "note": "Vesta gap in days, exact meaning masked",
+  "levels": null
+ },
+ "D4": {
+  "group": "D gaps",
+  "note": "Vesta gap in days, exact meaning masked",
+  "levels": null
+ },
+ "D1_minus_D4": {
+  "group": "D gaps",
+  "note": "Account age minus D4, in days",
+  "levels": null
+ },
+ "D5": {
+  "group": "D gaps",
+  "note": "Vesta gap in days, exact meaning masked",
+  "levels": null
+ },
+ "D6": {
+  "group": "D gaps",
+  "note": "Vesta gap in days, exact meaning masked",
+  "levels": null
+ },
+ "D7": {
+  "group": "D gaps",
+  "note": "Vesta gap in days, exact meaning masked",
+  "levels": null
+ },
+ "D8": {
+  "group": "D gaps",
+  "note": "Vesta gap in days, exact meaning masked",
+  "levels": null
+ },
+ "D9": {
+  "group": "D gaps",
+  "note": "Vesta gap in days, exact meaning masked",
+  "levels": null
+ },
+ "D10": {
+  "group": "D gaps",
+  "note": "Vesta gap in days, exact meaning masked",
+  "levels": null
+ },
+ "D1_minus_D10": {
+  "group": "D gaps",
+  "note": "Account age minus D10, in days",
+  "levels": null
+ },
+ "D11": {
+  "group": "D gaps",
+  "note": "Vesta gap in days, exact meaning masked",
+  "levels": null
+ },
+ "D1_minus_D11": {
+  "group": "D gaps",
+  "note": "Account age minus D11, in days",
+  "levels": null
+ },
+ "D12": {
+  "group": "D gaps",
+  "note": "Vesta gap in days, exact meaning masked",
+  "levels": null
+ },
+ "D13": {
+  "group": "D gaps",
+  "note": "Vesta gap in days, exact meaning masked",
+  "levels": null
+ },
+ "D14": {
+  "group": "D gaps",
+  "note": "Vesta gap in days, exact meaning masked",
+  "levels": null
+ },
+ "D15": {
+  "group": "D gaps",
+  "note": "Vesta gap in days, exact meaning masked",
+  "levels": null
+ },
+ "D1_minus_D15": {
+  "group": "D gaps",
+  "note": "Account age minus D15, in days",
+  "levels": null
+ },
+ "has_identity": {
+  "group": "identity",
+  "note": "1 if device and network data exists",
+  "levels": null
+ },
+ "DeviceType": {
+  "group": "identity",
+  "note": "Mobile or desktop",
+  "levels": [
+   "desktop",
+   "mobile",
+   "other"
+  ]
+ },
+ "os_family": {
+  "group": "identity",
+  "note": "Operating system, without version (versions drift)",
+  "levels": [
+   "android",
+   "func",
+   "ios",
+   "linux",
+   "mac",
+   "windows",
+   "other"
+  ]
+ },
+ "browser_family": {
+  "group": "identity",
+  "note": "Browser, without version (versions drift)",
+  "levels": [
+   "android",
+   "chrome",
+   "edge",
+   "firefox",
+   "ie",
+   "opera",
+   "safari",
+   "samsung",
+   "other"
+  ]
+ },
+ "id_01": {
+  "group": "identity",
+  "note": "Vesta identity field, numeric",
+  "levels": null
+ },
+ "id_02": {
+  "group": "identity",
+  "note": "Vesta identity field, numeric",
+  "levels": null
+ },
+ "id_03": {
+  "group": "identity",
+  "note": "Vesta identity field, numeric",
+  "levels": null
+ },
+ "id_04": {
+  "group": "identity",
+  "note": "Vesta identity field, numeric",
+  "levels": null
+ },
+ "id_05": {
+  "group": "identity",
+  "note": "Vesta identity field, numeric",
+  "levels": null
+ },
+ "id_06": {
+  "group": "identity",
+  "note": "Vesta identity field, numeric",
+  "levels": null
+ },
+ "id_07": {
+  "group": "identity",
+  "note": "Vesta identity field, numeric",
+  "levels": null
+ },
+ "id_08": {
+  "group": "identity",
+  "note": "Vesta identity field, numeric",
+  "levels": null
+ },
+ "id_09": {
+  "group": "identity",
+  "note": "Vesta identity field, numeric",
+  "levels": null
+ },
+ "id_10": {
+  "group": "identity",
+  "note": "Vesta identity field, numeric",
+  "levels": null
+ },
+ "id_11": {
+  "group": "identity",
+  "note": "Vesta identity field, numeric",
+  "levels": null
+ },
+ "id_12": {
+  "group": "identity",
+  "note": "Vesta identity field, category",
+  "levels": [
+   "Found",
+   "NotFound",
+   "other"
+  ]
+ },
+ "id_13": {
+  "group": "identity",
+  "note": "Vesta identity field, numeric",
+  "levels": null
+ },
+ "id_14": {
+  "group": "identity",
+  "note": "Vesta identity field, numeric",
+  "levels": null
+ },
+ "id_15": {
+  "group": "identity",
+  "note": "Vesta identity field, category",
+  "levels": [
+   "Found",
+   "New",
+   "Unknown",
+   "other"
+  ]
+ },
+ "id_16": {
+  "group": "identity",
+  "note": "Vesta identity field, category",
+  "levels": [
+   "Found",
+   "NotFound",
+   "other"
+  ]
+ },
+ "id_17": {
+  "group": "identity",
+  "note": "Vesta identity field, numeric",
+  "levels": null
+ },
+ "id_18": {
+  "group": "identity",
+  "note": "Vesta identity field, numeric",
+  "levels": null
+ },
+ "id_19": {
+  "group": "identity",
+  "note": "Vesta identity field, numeric",
+  "levels": null
+ },
+ "id_20": {
+  "group": "identity",
+  "note": "Vesta identity field, numeric",
+  "levels": null
+ },
+ "id_21": {
+  "group": "identity",
+  "note": "Vesta identity field, numeric",
+  "levels": null
+ },
+ "id_22": {
+  "group": "identity",
+  "note": "Vesta identity field, numeric",
+  "levels": null
+ },
+ "id_23": {
+  "group": "identity",
+  "note": "Vesta identity field, category",
+  "levels": [
+   "IP_PROXY:ANONYMOUS",
+   "IP_PROXY:HIDDEN",
+   "IP_PROXY:TRANSPARENT",
+   "other"
+  ]
+ },
+ "id_24": {
+  "group": "identity",
+  "note": "Vesta identity field, numeric",
+  "levels": null
+ },
+ "id_25": {
+  "group": "identity",
+  "note": "Vesta identity field, numeric",
+  "levels": null
+ },
+ "id_26": {
+  "group": "identity",
+  "note": "Vesta identity field, numeric",
+  "levels": null
+ },
+ "id_27": {
+  "group": "identity",
+  "note": "Vesta identity field, category",
+  "levels": [
+   "Found",
+   "NotFound",
+   "other"
+  ]
+ },
+ "id_28": {
+  "group": "identity",
+  "note": "Vesta identity field, category",
+  "levels": [
+   "Found",
+   "New",
+   "other"
+  ]
+ },
+ "id_29": {
+  "group": "identity",
+  "note": "Vesta identity field, category",
+  "levels": [
+   "Found",
+   "NotFound",
+   "other"
+  ]
+ },
+ "id_32": {
+  "group": "identity",
+  "note": "Vesta identity field, numeric",
+  "levels": null
+ },
+ "id_34": {
+  "group": "identity",
+  "note": "Vesta identity field, category",
+  "levels": [
+   "match_status:-1",
+   "match_status:0",
+   "match_status:1",
+   "match_status:2",
+   "other"
+  ]
+ },
+ "id_35": {
+  "group": "identity",
+  "note": "Vesta identity field, category",
+  "levels": [
+   "False",
+   "True",
+   "other"
+  ]
+ },
+ "id_36": {
+  "group": "identity",
+  "note": "Vesta identity field, category",
+  "levels": [
+   "False",
+   "True",
+   "other"
+  ]
+ },
+ "id_37": {
+  "group": "identity",
+  "note": "Vesta identity field, category",
+  "levels": [
+   "False",
+   "True",
+   "other"
+  ]
+ },
+ "id_38": {
+  "group": "identity",
+  "note": "Vesta identity field, category",
+  "levels": [
+   "False",
+   "True",
+   "other"
+  ]
+ },
+ "freq_card1": {
+  "group": "frequency",
+  "note": "Share of train payments with this card1",
+  "levels": null
+ },
+ "freq_addr1": {
+  "group": "frequency",
+  "note": "Share of train payments with this addr1",
+  "levels": null
+ },
+ "freq_P_emaildomain": {
+  "group": "frequency",
+  "note": "Share of train payments with this P_emaildomain",
+  "levels": null
+ },
+ "freq_R_emaildomain": {
+  "group": "frequency",
+  "note": "Share of train payments with this R_emaildomain",
+  "levels": null
+ },
+ "freq_DeviceInfo": {
+  "group": "frequency",
+  "note": "Share of train payments with this DeviceInfo",
+  "levels": null
+ },
+ "freq_id_33": {
+  "group": "frequency",
+  "note": "Share of train payments with this id_33",
+  "levels": null
+ },
+ "missing_D": {
+  "group": "missing values",
+  "note": "Number of missing D columns",
+  "levels": null
+ },
+ "missing_M": {
+  "group": "missing values",
+  "note": "Number of missing M columns",
+  "levels": null
+ },
+ "missing_V": {
+  "group": "missing values",
+  "note": "Number of missing V columns",
+  "levels": null
+ },
+ "missing_addr1": {
+  "group": "missing values",
+  "note": "1 if addr1 is missing",
+  "levels": null
+ },
+ "missing_P_emaildomain": {
+  "group": "missing values",
+  "note": "1 if P_emaildomain is missing",
+  "levels": null
+ },
+ "missing_R_emaildomain": {
+  "group": "missing values",
+  "note": "1 if R_emaildomain is missing",
+  "levels": null
+ },
+ "missing_dist1": {
+  "group": "missing values",
+  "note": "1 if dist1 is missing",
+  "levels": null
+ },
+ "V1": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V2": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V5": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V7": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V8": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V10": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V13": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V14": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V17": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V20": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V23": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V26": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V27": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V30": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V34": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V36": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V37": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V40": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V41": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V44": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V47": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V48": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V52": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V54": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V56": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V59": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V62": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V65": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V67": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V68": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V70": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V76": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V77": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V80": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V82": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V86": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V88": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V89": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V91": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V94": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V95": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V96": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V98": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V100": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V103": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V104": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V105": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V108": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V109": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V111": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V114": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V115": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V117": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V118": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V120": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V121": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V123": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V124": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V126": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V127": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V129": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V130": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V134": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V136": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V138": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V139": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V142": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V146": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V156": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V160": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V162": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V167": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V169": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V170": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V173": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V175": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V180": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V181": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V184": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V188": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V197": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V202": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V203": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V205": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V209": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V210": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V211": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V214": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V219": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V220": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V221": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V223": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V228": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V234": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V237": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V238": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V240": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V244": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V250": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V252": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V260": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V262": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V263": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V264": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V266": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V271": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V273": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V275": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V279": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V281": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V282": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V283": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V284": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V285": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V286": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V289": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V290": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V296": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V297": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V298": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V299": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V300": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V303": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V305": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V306": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V307": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V309": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V310": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V313": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V314": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V320": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V322": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V323": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V325": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V328": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V329": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V332": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V335": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ },
+ "V338": {
+  "group": "V columns",
+  "note": "Vesta engineered feature, meaning masked",
+  "levels": null
+ }
+}

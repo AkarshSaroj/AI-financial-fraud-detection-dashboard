@@ -1,0 +1,10 @@
+rule,flagged_pct,fraud_rate_pct,points
+Product C on a credit card,4.73,16.23,5
+Product C on another card,6.85,6.95,2
+"New account, credit card, Rs 25,000+",3.39,6.58,2
+New account,55.76,4.36,1
+"Credit card, not product C",22.23,4.17,1
+Relative hours 5-10,4.98,7.12,2
+"Relative hours 5-10, same email domain",1.31,16.45,5
+"H or R on mobile, same email domain",2.43,9.72,3
+Product S on mobile,0.34,13.52,4
