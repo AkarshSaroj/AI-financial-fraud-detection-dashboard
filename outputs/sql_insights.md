@@ -15,13 +15,26 @@
 
 ## Insights
 
-### 1. Most fraud starts on an account's first day
-87% of first frauds (5,517 of 6,322) happen when the account age is zero days, against 49% of all transactions. For
-customers with no earlier fraud, the rate is **2.7% on day one and 0.3-0.6% after that**.
+### 1. Fraud mostly hits new customers; customers seen before with no fraud are very safe
+87% of first frauds (5,517 of 6,322) fall on day zero of the account (D1 = 0). For context, 49% of **all** transactions
+and 57% of all fraud also fall on day zero, so this is a strong skew, not an exclusive pattern. In products H and R
+almost every account is on day zero, so the finding adds little there. In W, 37% of transactions but 81% of first
+frauds are on day zero.
 
-*Business meaning:* checks matter most at the first payment. Customers who get past it cleanly are very low risk and
-should face little friction.
-*Candidate rule:* extra checks on first-day accounts when another risk sign is present. First-day alone flags half of all
+*Is it caused by how we build the ID?* No. It stays at 87-89% without the fallback IDs, and when customers are grouped by
+card number only, without using D1 (`sql/13_first_fraud_check.sql`).
+
+*Account age is not the whole story.* Leaving out customers with an earlier fraud and the first 30 days:
+
+| | First time in our data | Seen before |
+|---|---:|---:|
+| Account day zero | 4.0% fraud | 2.0% |
+| Older account | 2.2% | **0.06%** |
+
+*Business meaning:* the clearest signal is that an older account with clean history here is almost never fraud. Those
+customers should face little friction, and checks should go to new or unseen ones. "Clean" uses labels that arrive late,
+so a live system would see a somewhat weaker effect.
+*Candidate rule:* extra checks on new accounts when another risk sign is present. Day zero alone covers half of all
 payments, so it cannot be used by itself.
 
 ### 2. Repeat payments look risky, but most of that is the labelling

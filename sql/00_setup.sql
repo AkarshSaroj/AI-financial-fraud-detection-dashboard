@@ -1,4 +1,4 @@
--- 00_setup.sql | Shared tables for the fraud analysis (files 01-12). Creates TEMP tables only.
+-- 00_setup.sql | Shared tables for the fraud analysis (files 01-13). Creates TEMP tables only.
 --
 -- history = every transaction up to the end of the validation period (including the gap days), so that
 --           "previous transactions" of a customer are counted correctly.
