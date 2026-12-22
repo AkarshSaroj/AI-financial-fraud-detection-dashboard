@@ -1,0 +1,22 @@
+# Data (Kaggle competition rules: do not redistribute)
+data/
+*.parquet
+*.duckdb
+*.duckdb.wal
+
+# Secrets
+.env
+kaggle.json
+
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Large model files
+*.pkl
+*.joblib
+models/
+
+# System
+.DS_Store
