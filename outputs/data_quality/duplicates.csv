@@ -1,0 +1,4 @@
+check_name,extra_rows
+Repeated TransactionID,0
+Rows identical in every column except TransactionID,3
+"Same customer ID, product and amount within 60 seconds",8498

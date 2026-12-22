@@ -1,0 +1,7 @@
+split,id_status,ids,transactions,fraud,pct_of_transactions
+validation,new ID,22798,38494,1987.0,58.7
+validation,"seen in train, no fraud",14673,26180,13.0,40.0
+validation,"seen in train, with fraud",350,854,463.0,1.3
+final_test,new ID,32182,60222,2599.0,70.5
+final_test,"seen in train, no fraud",12543,24512,41.0,28.7
+final_test,"seen in train, with fraud",272,696,354.0,0.8

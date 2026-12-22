@@ -1,0 +1,6 @@
+split,first_day,last_day,days,transactions,fraud,fraud_rate_pct
+train,1,102,102,359382,12144.0,3.38
+gap_1,103,116,14,41698,1819.0,4.36
+validation,117,138,22,65528,2463.0,3.76
+gap_2,139,152,14,38502,1243.0,3.23
+final_test,153,182,30,85430,2994.0,3.5

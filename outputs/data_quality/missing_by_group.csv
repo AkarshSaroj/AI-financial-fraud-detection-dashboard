@@ -1,0 +1,11 @@
+column_group,columns,min_missing,median_missing,max_missing,columns_over_90pct
+"amount, product",2,0.0,0.0,0.0,0
+card1-card6,6,0.0,0.0027,0.0151,0
+addr1-addr2,2,0.1113,0.1113,0.1113,0
+dist1-dist2,2,0.5965,0.7664,0.9363,1
+email domains,2,0.1599,0.4637,0.7675,0
+C columns,14,0.0,0.0,0.0,0
+D columns,15,0.0021,0.5247,0.9341,1
+M columns,9,0.2868,0.4766,0.5935,0
+V columns,339,0.0,0.4729,0.8612,0
+"identity (id_*, Device*)",40,0.7558,0.7917,0.992,10

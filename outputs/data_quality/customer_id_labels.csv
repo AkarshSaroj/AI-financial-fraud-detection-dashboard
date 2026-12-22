@@ -1,0 +1,4 @@
+id_method,ids_with_2plus,pct_same_label,ids_with_fraud,pct_fraud_ids_all_fraud,base_fraud_rate_pct,pct_other_also_fraud
+,77080,97.15,4012,45.2,3.76,76.2
+card_address_start,68396,98.54,2216,55.0,2.73,83.5
+no_address,8684,86.17,1796,33.1,11.92,63.0

@@ -1,0 +1,4 @@
+id_method,ids,transactions,largest_id,pct_ids_single,pct_transactions_single,one_card2,one_card5,one_card6,one_purchaser_email,one_recipient_email
+card_address_start,199070,523746.0,1414,58.0,22.1,99.3,97.1,99.8,73.9,95.1
+no_address,26484,65525.0,77,58.9,23.8,98.8,99.9,99.9,100.0,100.0
+unlinked,1269,1269.0,1,100.0,100.0,,,,,
