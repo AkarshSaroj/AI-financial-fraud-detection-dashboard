@@ -1,0 +1,22 @@
+assumption,value,base_case,Approve everything (lakh),"Model, cost-based (recommended) (lakh)","Model, one fixed cut-off (lakh)","Rules, cost-based (lakh)","Rules, one fixed cut-off (lakh)","Logistic regression, cost-based (lakh)",cheapest,otp_count,block_count,review_count,genuine_interruption_pct
+fraud_stopped_rate,0.6,False,456.602,220.446,311.465,363.768,424.227,264.978,"Model, cost-based (recommended)",838,2504,838,2.263
+fraud_stopped_rate,0.7,False,456.602,217.081,290.635,356.775,419.529,260.379,"Model, cost-based (recommended)",1164,2166,838,2.267
+fraud_stopped_rate,0.85,True,456.602,197.769,259.39,340.016,412.482,246.488,"Model, cost-based (recommended)",1710,1617,838,2.278
+fraud_stopped_rate,0.95,False,456.602,181.295,238.561,327.725,407.784,231.38,"Model, cost-based (recommended)",2171,1141,838,2.268
+genuine_abandon_rate,0.02,False,456.602,195.267,258.345,334.553,412.01,243.352,"Model, cost-based (recommended)",1705,1595,838,2.26
+genuine_abandon_rate,0.05,True,456.602,197.769,259.39,340.016,412.482,246.488,"Model, cost-based (recommended)",1710,1617,838,2.278
+genuine_abandon_rate,0.1,False,456.602,201.541,261.132,348.175,413.269,249.25,"Model, cost-based (recommended)",1686,1670,838,2.296
+genuine_abandon_rate,0.15,False,456.602,204.302,262.874,357.461,414.055,250.664,"Model, cost-based (recommended)",1631,1723,838,2.28
+dispute_fee_inr,500.0,False,426.662,182.463,244.17,313.626,387.025,226.228,"Model, cost-based (recommended)",1765,1514,838,2.271
+dispute_fee_inr,1500.0,True,456.602,197.769,259.39,340.016,412.482,246.488,"Model, cost-based (recommended)",1710,1617,838,2.278
+dispute_fee_inr,3000.0,False,501.512,220.304,282.22,382.913,450.669,272.831,"Model, cost-based (recommended)",1617,1767,838,2.299
+blocked_genuine_margin_share,0.05,False,456.602,191.402,258.476,335.705,412.128,240.405,"Model, cost-based (recommended)",1279,2040,838,2.27
+blocked_genuine_margin_share,0.1,True,456.602,197.769,259.39,340.016,412.482,246.488,"Model, cost-based (recommended)",1710,1617,838,2.278
+blocked_genuine_margin_share,0.2,False,456.602,207.362,261.219,352.313,413.191,254.851,"Model, cost-based (recommended)",1985,1365,838,2.294
+review_capacity_share,0.005,False,456.602,205.678,266.619,350.918,414.522,256.003,"Model, cost-based (recommended)",1721,1618,412,2.281
+review_capacity_share,0.01,True,456.602,197.769,259.39,340.016,412.482,246.488,"Model, cost-based (recommended)",1710,1617,838,2.278
+review_capacity_share,0.02,False,456.602,182.968,242.379,325.738,408.799,227.513,"Model, cost-based (recommended)",1688,1615,1693,2.272
+review_capacity_share,0.03,False,456.602,173.385,229.143,301.913,393.833,211.104,"Model, cost-based (recommended)",1664,1613,2547,2.268
+fraud_caught_rate,0.6,False,456.602,202.893,265.068,345.126,413.869,252.74,"Model, cost-based (recommended)",1710,1617,838,2.278
+fraud_caught_rate,0.8,True,456.602,197.769,259.39,340.016,412.482,246.488,"Model, cost-based (recommended)",1710,1617,838,2.278
+fraud_caught_rate,0.95,False,456.602,191.464,255.133,335.756,411.442,241.037,"Model, cost-based (recommended)",1681,1608,838,2.251
