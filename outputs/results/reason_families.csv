@@ -1,0 +1,18 @@
+family,meaning_masked,mean_push,top_reason_pct
+Vesta count fields,True,1.31,45.546
+Vesta engineered fields,True,1.084,34.214
+Vesta day-gap fields,True,0.458,5.066
+Recent card activity,False,0.246,7.323
+Amount,False,0.213,4.946
+Vesta identity fields,True,0.163,0.384
+How common the details are,False,0.132,0.192
+Card and address codes,True,0.131,0.36
+Product and card type,False,0.121,0.816
+Email domain,False,0.108,0.216
+Vesta match flags,True,0.088,0.792
+Recent customer activity,False,0.051,0.12
+Account age,False,0.047,0.0
+Device,False,0.025,0.0
+Time of day or week,False,0.024,0.024
+Missing data,False,0.022,0.0
+First time seen,False,-0.003,0.0

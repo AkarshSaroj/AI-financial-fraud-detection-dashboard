@@ -42,3 +42,11 @@ analysis:
 duckdb:
   memory_limit: "8GB"
   threads: 6
+
+# Which flagged test payments get an AI summary. Fixed before any summary was written.
+case_summaries:
+  high_value: 40      # flagged payments with the highest probability x amount
+  borderline: 30      # OTP payments where interrupting saved the least per genuine customer disturbed
+  false_alarms: 30    # genuine payments that were flagged, highest probability first (the label picks the case,
+                      # but is never shown to the AI)
+  cases_per_request: 5

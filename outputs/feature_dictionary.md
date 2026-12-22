@@ -48,15 +48,15 @@ Vesta calculated the C, D, V, M and id fields. We assume they were known at paym
 
 | Feature | Meaning | Late-train AUC | Importance |
 |---|---|---:|---:|
-| card_amount_mean_30d | Average earlier amount of this card number (card1), last 30 days | 0.640 | 1.8% |
-| card_amount_std_30d | Spread of earlier amounts of this card number (card1), last 30 days | 0.601 | 1.6% |
-| card_count_30d | Earlier payments by this card number (card1) in the last 30d | 0.521 | 1.6% |
-| card_amount_vs_mean | This amount divided by the card number (card1)'s earlier average | 0.542 | 1.4% |
-| card_amount_z | How unusual this amount is for this card number (card1) | 0.551 | 1.3% |
-| card_count_7d | Earlier payments by this card number (card1) in the last 7d | 0.549 | 1.2% |
-| card_seconds_since_last | Seconds since the previous payment by this card number (card1) | 0.572 | 0.9% |
-| card_count_24h | Earlier payments by this card number (card1) in the last 24h | 0.555 | 0.7% |
-| card_count_1h | Earlier payments by this card number (card1) in the last 1h | 0.555 | 0.2% |
+| card_amount_mean_30d | Average earlier amount of this card code (card1), last 30 days | 0.640 | 1.8% |
+| card_amount_std_30d | Spread of earlier amounts of this card code (card1), last 30 days | 0.601 | 1.6% |
+| card_count_30d | Earlier payments by this card code (card1) in the last 30d | 0.521 | 1.6% |
+| card_amount_vs_mean | This amount divided by the card code (card1)'s earlier average | 0.542 | 1.4% |
+| card_amount_z | How unusual this amount is for this card code (card1) | 0.551 | 1.3% |
+| card_count_7d | Earlier payments by this card code (card1) in the last 7d | 0.549 | 1.2% |
+| card_seconds_since_last | Seconds since the previous payment by this card code (card1) | 0.572 | 0.9% |
+| card_count_24h | Earlier payments by this card code (card1) in the last 24h | 0.555 | 0.7% |
+| card_count_1h | Earlier payments by this card code (card1) in the last 1h | 0.555 | 0.2% |
 
 ## First seen
 

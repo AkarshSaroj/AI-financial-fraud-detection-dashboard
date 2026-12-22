@@ -22,7 +22,7 @@ almost every account is on day zero, so the finding adds little there. In W, 37%
 frauds are on day zero.
 
 *Is it caused by how we build the ID?* No. It stays at 87-89% without the fallback IDs, and when customers are grouped by
-card number only, without using D1 (`sql/13_first_fraud_check.sql`).
+card code (card1) only, without using D1 (`sql/13_first_fraud_check.sql`).
 
 *Account age is not the whole story.* Leaving out customers with an earlier fraud and the first 30 days:
 

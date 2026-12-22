@@ -6,9 +6,9 @@ WITH keyed AS (
     UNION ALL
     SELECT 'estimated ID, without fallback IDs', customer_id, * FROM transactions WHERE id_method = 'card_address_start'
     UNION ALL
-    SELECT 'card number only (no D1)', CAST(card1 AS VARCHAR), * FROM transactions
+    SELECT 'card code card1 only (no D1)', CAST(card1 AS VARCHAR), * FROM transactions
     UNION ALL
-    SELECT 'card number + billing area (no D1)', card1 || '_' || addr1, * FROM transactions WHERE addr1 IS NOT NULL
+    SELECT 'card code + billing area (no D1)', card1 || '_' || addr1, * FROM transactions WHERE addr1 IS NOT NULL
 ),
 ordered AS (
     SELECT customer_key, split, isFraud, D1,

@@ -1,8 +1,8 @@
 check_name,first_frauds,pct_first_frauds_on_day_0,pct_all_transactions_on_day_0,transactions_no_earlier_fraud,fraud_rate_pct
 "estimated ID, all",6322,87.3,49.3,,
 "estimated ID, without fallback IDs",3625,88.9,46.3,,
-card number + billing area (no D1),2418,87.7,46.2,,
-card number only (no D1),1415,87.0,49.3,,
+card code + billing area (no D1),2418,87.7,46.2,,
+card code card1 only (no D1),1415,87.0,49.3,,
 "account day 0, first time seen in data",,,,84390,4.0
 "older account, first time seen in data",,,,16524,2.15
 "account day 0, seen before",,,,40936,2.02

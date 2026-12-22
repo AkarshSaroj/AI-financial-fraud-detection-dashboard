@@ -71,47 +71,47 @@
  },
  "card_seconds_since_last": {
   "group": "card history",
-  "note": "Seconds since the previous payment by this card number (card1)",
+  "note": "Seconds since the previous payment by this card code (card1)",
   "levels": null
  },
  "card_count_1h": {
   "group": "card history",
-  "note": "Earlier payments by this card number (card1) in the last 1h",
+  "note": "Earlier payments by this card code (card1) in the last 1h",
   "levels": null
  },
  "card_count_24h": {
   "group": "card history",
-  "note": "Earlier payments by this card number (card1) in the last 24h",
+  "note": "Earlier payments by this card code (card1) in the last 24h",
   "levels": null
  },
  "card_count_7d": {
   "group": "card history",
-  "note": "Earlier payments by this card number (card1) in the last 7d",
+  "note": "Earlier payments by this card code (card1) in the last 7d",
   "levels": null
  },
  "card_count_30d": {
   "group": "card history",
-  "note": "Earlier payments by this card number (card1) in the last 30d",
+  "note": "Earlier payments by this card code (card1) in the last 30d",
   "levels": null
  },
  "card_amount_mean_30d": {
   "group": "card history",
-  "note": "Average earlier amount of this card number (card1), last 30 days",
+  "note": "Average earlier amount of this card code (card1), last 30 days",
   "levels": null
  },
  "card_amount_std_30d": {
   "group": "card history",
-  "note": "Spread of earlier amounts of this card number (card1), last 30 days",
+  "note": "Spread of earlier amounts of this card code (card1), last 30 days",
   "levels": null
  },
  "card_amount_vs_mean": {
   "group": "card history",
-  "note": "This amount divided by the card number (card1)'s earlier average",
+  "note": "This amount divided by the card code (card1)'s earlier average",
   "levels": null
  },
  "card_amount_z": {
   "group": "card history",
-  "note": "How unusual this amount is for this card number (card1)",
+  "note": "How unusual this amount is for this card code (card1)",
   "levels": null
  },
  "cust_same_amount_30d": {

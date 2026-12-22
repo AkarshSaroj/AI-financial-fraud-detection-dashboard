@@ -78,7 +78,7 @@ add("time", "relative_hour", df["relative_hour"], "Hour within the relative day 
 add("time", "relative_weekday", (df["day"] - 1) % 7, "Position within a 7-day cycle (not a known weekday)")
 
 # 3. Customer and card history ---------------------------------------------------------------------------
-for who, label in [("cust", "estimated customer"), ("card", "card number (card1)")]:
+for who, label in [("cust", "estimated customer"), ("card", "card code (card1)")]:
     group = "customer history" if who == "cust" else "card history"
     add(group, f"{who}_seconds_since_last", df[f"{who}_seconds_since_last"], f"Seconds since the previous payment by this {label}")
     for w in ("1h", "24h", "7d", "30d"):
