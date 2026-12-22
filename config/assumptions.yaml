@@ -1,0 +1,39 @@
+# Business assumptions for "Zuvopay", a FICTIONAL company used to frame this project.
+# The transactions are real (IEEE-CIS / Vesta). Every business value below is a PLACEHOLDER
+# chosen for this case study. None of them is sourced; replace them with real figures before use.
+
+company: "Zuvopay"
+
+currency:
+  usd_inr: 90                         # fixed rate; amounts in the data are USD
+
+costs:
+  approved_fraud_loss_share: 1.00     # share of the amount lost when fraud is approved
+  dispute_fee_inr: 1500               # added to every approved fraud
+  blocked_genuine_margin_share: 0.10  # margin lost when a genuine payment is blocked
+  blocked_genuine_goodwill_inr: 200   # added to every blocked genuine payment
+  manual_review_inr: 60               # cost of one manual review
+
+otp:
+  genuine_abandon_rate: 0.05          # genuine customers who give up at the OTP step
+  fraud_stopped_rate: 0.85            # fraud attempts the OTP step stops
+
+limits:
+  review_capacity_share: 0.01         # manual reviews per day, as a share of daily transactions
+  genuine_interruption_cap: 0.02      # max share of genuine transactions blocked or challenged
+
+# Time split of the labelled file, in relative days (day 1 = first day in the data, inclusive).
+# Gaps keep a distance between periods, because fraud is confirmed some time after it happens.
+time_split:
+  train: [1, 102]
+  gap_1: [103, 116]
+  validation: [117, 138]
+  gap_2: [139, 152]
+  final_test: [153, 182]
+
+analysis:
+  min_segment_size: 200               # smaller segments are not reported
+
+duckdb:
+  memory_limit: "8GB"
+  threads: 6
