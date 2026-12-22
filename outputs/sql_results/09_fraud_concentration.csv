@@ -1,0 +1,7 @@
+customers_with_fraud,customers,fraud_transactions,fraud_lakh_inr,share_of_fraud_value_pct,share_of_fraud_count_pct
+top 1%,64,1126.0,403.5,21.3,7.7
+top 5%,320,3064.0,835.1,44.0,21.0
+top 10%,640,4585.0,1077.0,56.7,31.4
+top 20%,1281,6444.0,1357.5,71.5,44.1
+top 50%,3198,10266.0,1734.1,91.3,70.3
+top 100%,6395,14607.0,1898.9,100.0,100.0

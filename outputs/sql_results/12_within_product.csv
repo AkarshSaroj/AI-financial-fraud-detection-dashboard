@@ -1,0 +1,22 @@
+pattern,product,transactions_with,fraud_rate_with_pct,transactions_without,fraud_rate_without_pct
+credit card (vs debit),C,20247,16.5,29341,7.36
+credit card (vs debit),H,15314,4.79,13182,4.17
+credit card (vs debit),R,21454,3.59,9115,3.12
+credit card (vs debit),S,3792,5.96,3563,6.37
+credit card (vs debit),W,49948,4.33,258092,1.6
+first day of account (vs older),C,36846,10.83,12686,11.83
+first day of account (vs older),H,27185,4.33,1312,8.08
+first day of account (vs older),R,27099,3.67,3473,1.7
+first day of account (vs older),S,3769,4.46,3587,7.95
+first day of account (vs older),W,114629,1.76,193440,2.21
+mobile (vs desktop),C,20622,12.53,23067,11.11
+mobile (vs desktop),H,11193,5.24,16516,4.15
+mobile (vs desktop),R,9068,6.99,20470,1.97
+mobile (vs desktop),S,1448,13.05,5692,4.53
+relative hours 5-10 (vs other hours),C,4261,19.74,45414,10.27
+relative hours 5-10 (vs other hours),H,1722,10.45,26775,4.12
+relative hours 5-10 (vs other hours),R,1142,7.18,29430,3.3
+relative hours 5-10 (vs other hours),S,346,14.16,7010,5.76
+relative hours 5-10 (vs other hours),W,13416,3.23,295394,1.99
+same email domain (vs different),H,11118,8.61,7434,3.01
+same email domain (vs different),R,19029,4.14,11515,2.31

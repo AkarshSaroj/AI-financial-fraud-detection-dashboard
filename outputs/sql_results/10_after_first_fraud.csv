@@ -1,0 +1,5 @@
+time_after_first_fraud,customers_with_fraud,customers_with_more_fraud,transactions,fraud,fraud_rate_pct,fraud_lakh_inr
+1. within 1 day,5329,1541,6702,3020.0,45.1,332.2
+2. days 2-7,5329,616,1829,1496.0,81.8,230.0
+3. days 8-14,5329,268,891,640.0,71.8,85.8
+4. days 15-36,5329,373,1660,1060.0,63.9,133.8

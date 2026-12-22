@@ -1,0 +1,11 @@
+time_window,previous_transactions,transactions,fraud,fraud_rate_pct,transactions_no_earlier_fraud,fraud_rate_no_earlier_fraud_pct
+1 hour,0,362037,10525.0,2.91,353745,1.7
+1 hour,1,43282,2583.0,5.97,39679,0.63
+1 hour,2,11611,816.0,7.03,10284,0.53
+1 hour,3-4,6143,457.0,7.44,5262,0.3
+1 hour,5 or more,1837,226.0,12.3,1418,0.49
+24 hours,0,305203,7684.0,2.52,301217,1.7
+24 hours,1,57943,2887.0,4.98,54823,1.0
+24 hours,2,22856,1387.0,6.07,21076,1.13
+24 hours,3-4,19209,1325.0,6.9,17198,1.29
+24 hours,5 or more,19699,1324.0,6.72,16074,1.24

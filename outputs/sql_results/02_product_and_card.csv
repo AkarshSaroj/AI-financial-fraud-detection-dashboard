@@ -1,0 +1,25 @@
+segment_type,segment,transactions,fraud,fraud_rate_pct,times_average,fraud_lakh_inr,share_of_fraud_value_pct
+card network,discover,4920,348.0,7.07,2.06,112.2,5.9
+card network,mastercard,135557,4721.0,3.48,1.01,551.8,29.1
+card network,visa,276787,9320.0,3.37,0.98,1201.8,63.3
+card network,missing,831,25.0,3.01,0.88,3.8,0.2
+card network,american express,6815,193.0,2.83,0.82,29.2,1.5
+card type,credit,110755,7232.0,6.53,1.9,1025.6,54.0
+card type,missing,826,24.0,2.91,0.85,3.6,0.2
+card type,debit,313293,7351.0,2.35,0.68,869.6,45.8
+product,C,49675,5505.0,11.08,3.22,243.2,12.8
+product,S,7356,453.0,6.16,1.79,28.9,1.5
+product,H,28497,1283.0,4.5,1.31,184.7,9.7
+product,R,30572,1054.0,3.45,1.0,226.3,11.9
+product,W,308810,6312.0,2.04,0.59,1215.8,64.0
+product + card type,C / credit,20247,3340.0,16.5,4.8,151.0,8.0
+product + card type,C / debit,29341,2159.0,7.36,2.14,91.8,4.8
+product + card type,S / debit,3563,227.0,6.37,1.85,7.9,0.4
+product + card type,S / credit,3792,226.0,5.96,1.73,21.0,1.1
+product + card type,H / credit,15314,733.0,4.79,1.39,115.8,6.1
+product + card type,W / credit,49948,2163.0,4.33,1.26,575.8,30.3
+product + card type,H / debit,13182,550.0,4.17,1.21,69.0,3.6
+product + card type,R / credit,21454,770.0,3.59,1.04,162.1,8.5
+product + card type,R / debit,9115,284.0,3.12,0.91,64.3,3.4
+product + card type,W / missing,746,18.0,2.41,0.7,3.4,0.2
+product + card type,W / debit,258092,4131.0,1.6,0.47,636.6,33.5

@@ -1,0 +1,7 @@
+account_age,transactions,fraud,fraud_rate_pct,fraud_lakh_inr,share_of_fraud_value_pct,transactions_no_earlier_fraud,fraud_rate_no_earlier_fraud_pct,first_frauds
+1. first day,209528,8350.0,3.99,1033.2,54.4,202527,2.72,5517.0
+2. 1-7 days,21366,2016.0,9.44,315.9,16.6,18969,0.58,110.0
+3. 8-30 days,31737,1358.0,4.28,184.4,9.7,29910,0.44,133.0
+4. 31-180 days,79452,1742.0,2.19,183.5,9.7,77227,0.35,273.0
+5. over 180 days,81943,1116.0,1.36,178.4,9.4,80871,0.33,264.0
+6. unknown,884,25.0,2.83,3.5,0.2,884,2.83,25.0
