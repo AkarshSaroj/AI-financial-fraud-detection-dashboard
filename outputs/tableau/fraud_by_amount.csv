@@ -1,0 +1,15 @@
+Amount Band,Measure,Share
+1. <1K,Number of frauds,0.032
+2. 1-2.5K,Number of frauds,0.134
+3. 2.5-5K,Number of frauds,0.228
+4. 5-10K,Number of frauds,0.237
+5. 10-25K,Number of frauds,0.227
+6. 25-50K,Number of frauds,0.11
+7. 50K+,Number of frauds,0.031
+1. <1K,Fraud value,0.002
+2. 1-2.5K,Fraud value,0.018
+3. 2.5-5K,Fraud value,0.064
+4. 5-10K,Fraud value,0.131
+5. 10-25K,Fraud value,0.27
+6. 25-50K,Fraud value,0.292
+7. 50K+,Fraud value,0.222

@@ -1,0 +1,5 @@
+Customer Group,PR AUC
+Seen in training,0.5306
+New customer,0.5367
+No earlier fraud,0.5091
+After earlier fraud,0.8476

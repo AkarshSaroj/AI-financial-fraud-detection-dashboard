@@ -1,0 +1,13 @@
+Metric,Display,Caption
+Payments,"424,910","Payments, days 1-138"
+Fraud rate,3.44%,"Fraud rate (14,607 frauds)"
+Fraud value,Rs 19.0 crore,Fraud value (converted at Rs 90 per US dollar)
+First day share,54%,of fraud value is on an account's first day
+PR-AUC,0.527,PR-AUC (rules: 0.114)
+Top 1 pct,82%,of the riskiest 1% were fraud (rules: 25%)
+Cost,Rs 1.98 crore,"Simulated cost, 42% below rules"
+Interruption,2.28%,Genuine interrupted: MISSED the 2% target
+Flagged,"4,165","Payments flagged (4.9% of 85,430)"
+OTP,"1,710",Sent to OTP
+Blocked,"1,617",Blocked
+Reviewed,838,Sent to manual review

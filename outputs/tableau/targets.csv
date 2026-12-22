@@ -1,0 +1,5 @@
+Target,Result,Status
+1. PR-AUC: 2x rules or more,4.6x,Met
+2. Fraud value: beat rules,13.0% vs 5.2%,Met
+3. Interruption: 2% or less,2.28%,MISSED
+4. Cost: 25% below rules,42% lower,Met

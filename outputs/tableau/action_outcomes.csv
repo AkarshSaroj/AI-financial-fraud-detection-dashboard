@@ -1,0 +1,7 @@
+Action,Outcome,Payments,Share Of Action
+Block,Genuine,455,0.2814
+Block,Fraud,1162,0.7186
+OTP,Genuine,1408,0.8234
+OTP,Fraud,302,0.1766
+Manual review,Genuine,761,0.9081
+Manual review,Fraud,77,0.0919

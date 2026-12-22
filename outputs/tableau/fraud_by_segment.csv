@@ -1,0 +1,17 @@
+Segment Type,Segment,Payments,Fraud Rate
+Card network,discover,4920,0.0707
+Card network,mastercard,135557,0.0348
+Card network,visa,276787,0.0337
+Card network,missing,831,0.0301
+Card network,american express,6815,0.0283
+Card type,credit,110755,0.0653
+Card type,missing,826,0.0291
+Card type,debit,313293,0.0235
+Product,C,49675,0.1108
+Product,S,7356,0.0616
+Product,H,28497,0.045
+Product,R,30572,0.0345
+Product,W,308810,0.0204
+Device type,mobile,42331,0.0944
+Device type,desktop,65745,0.0594
+Device type,missing,316834,0.0212

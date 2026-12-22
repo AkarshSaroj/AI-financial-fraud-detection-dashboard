@@ -1,0 +1,7 @@
+Policy,Simulated Cost Rs Lakh,Genuine Interrupted,Is Recommended
+Approve everything,456.6,0.0,No
+"Model, cost-based",197.77,0.0228,Yes
+"Model, one cut-off",259.39,0.0233,No
+"Rules, cost-based",340.02,0.022,No
+"Rules, one cut-off",412.48,0.015,No
+"Logistic, cost-based",246.49,0.0198,No
