@@ -32,7 +32,9 @@ Rules:
 
 WORD_NUMBERS = dict(zip("two three four five six seven eight nine ten eleven twelve".split(), range(2, 13)))
 CLAIMS = r"confirmed fraud|is fraud\b|is fraudulent|was fraudulent|fraudulent (payment|transaction|activity)|stolen|fraudster|is genuine|is legitimate|real[- ]time"
-INVENTED = r"ip address|geolocation|\bcity\b|\bcountry\b|proxy|\bvpn\b|fingerprint|phone number|number of addresses|merchant|\bbin\b"
+MEANING = r"\b(measures?|represents?|indicates?|refers? to|stands? for|counts how|means that|suggests?|number of (addresses|cards|devices))\b"
+INVENTED = r"\bip\b|delivery|geolocation|\bcity\b|\bcountry\b|proxy|\bvpn\b|fingerprint|phone number|number of addresses|merchant|\bbin\b"
+DIRECTION = r"(higher|lower) than (\d+)"
 ACTION_WORDS = {"OTP": r"\botp\b", "block": r"\bblock(ed|ing)?\b", "manual review": r"\breview(ed)?\b"}
 
 
@@ -61,6 +63,10 @@ def problems(answer, pack):
         found.append(f"numbers not in the fact pack: {sorted(extra)}")
     if extra := fields_in(text) - fields_in(facts):
         found.append(f"fields not in the fact pack: {sorted(extra)}")
+    if extra := set(re.findall(DIRECTION, text.lower())) - set(re.findall(DIRECTION, facts)):
+        found.append(f"comparisons not in the fact pack: {sorted(extra)}")
+    if m := re.search(MEANING, str(answer["why_flagged"]).lower()):
+        found.append(f"why_flagged may give a field a meaning: '{m.group(0)}'")
     ids = {r["id"] for r in pack["reasons"]}
     if not set(answer["reason_ids"]) <= ids or "R1" not in answer["reason_ids"]:
         found.append("reason_ids must include R1 and only listed ids")

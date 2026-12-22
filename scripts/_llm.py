@@ -26,7 +26,8 @@ class Gemini:
         from google import genai
         from google.genai import types
         self.types, self.wait, self.last = types, wait_seconds, 0.0
-        self.client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+        self.client = genai.Client(api_key=os.environ["GEMINI_API_KEY"],
+                                   http_options=types.HttpOptions(timeout=90_000))      # 90 seconds
         names = [m.name.replace("models/", "") for m in self.client.models.list()]
         stable = [n for n in names if re.fullmatch(r"gemini-[\d.]+-flash(-lite)?", n)]
         version = lambda n: float(re.search(r"gemini-([\d.]+)", n).group(1))
@@ -57,7 +58,7 @@ class Gemini:
                     return None, model
                 continue
             except Exception as error:
-                code = getattr(error, "code", None)
+                code = getattr(error, "code", None) or (504 if "timeout" in type(error).__name__.lower() else None)
                 if code not in (404, 429, 500, 502, 503, 504):
                     raise RuntimeError(f"Gemini call failed: {type(error).__name__} {code}") from None
                 failures += 1

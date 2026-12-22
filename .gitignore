@@ -20,3 +20,6 @@ models/
 
 # System
 .DS_Store
+
+# Personal notes (resume, interview prep)
+private/
