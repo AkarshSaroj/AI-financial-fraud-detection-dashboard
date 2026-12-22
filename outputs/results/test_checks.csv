@@ -1,0 +1,9 @@
+check,value
+frozen_commit,eb5c372
+expected_fraud,3194.9
+actual_fraud,2994
+brier,0.0226
+brier_if_always_base_rate,0.03382
+pr_auc_vs_rules_ratio_95,"[4.16, 5.23]"
+saving_vs_rules_cost_based_95,"[0.354, 0.469]"
+saving_vs_approve_everything_95,"[0.517, 0.61]"

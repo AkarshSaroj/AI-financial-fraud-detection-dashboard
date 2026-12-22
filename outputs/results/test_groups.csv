@@ -1,0 +1,6 @@
+group,transactions,fraud,fraud_rate_pct,fraud_lakh_inr
+All payments,85430,2994,3.5,411.69
+Customer seen in train,25208,395,1.57,40.96
+Customer not seen in train,60222,2599,4.32,370.73
+No earlier fraud on this customer,82290,1222,1.48,174.87
+After an earlier fraud on this customer,3140,1772,56.43,236.82

@@ -1,0 +1,7 @@
+policy,cost_lakh_inr,low_95,high_95,saving_vs_approve_pct,genuine_interruption_pct,fraud_value_treated_pct,approve_count,otp_count,block_count,review_count
+Approve everything,456.6,403.1,514.46,0.0,0.0,0.0,85430,0,0,0
+"Model, cost-based (recommended)",197.77,175.55,224.01,56.69,2.28,66.98,81265,1710,1617,838
+"Model, one fixed cut-off",259.39,224.42,299.36,43.19,2.33,51.15,81089,3503,0,838
+"Rules, cost-based",340.02,304.86,377.16,25.53,2.2,35.71,82585,2007,0,838
+"Rules, one fixed cut-off",412.48,359.83,468.94,9.66,1.5,11.14,82981,1611,0,838
+"Logistic regression, cost-based",246.49,221.89,271.48,46.02,1.98,56.16,81903,1682,1007,838
