@@ -1,0 +1,278 @@
+feature,group,auc_early_train,auc_late_train,kept
+amount_log,amount,0.6729,0.6453,True
+amount_cents,amount,0.6888,0.6958,True
+amount_over_2_decimals,amount,0.6287,0.6206,True
+relative_hour,time,0.5728,0.5519,True
+relative_weekday,time,0.5186,0.5068,True
+cust_seconds_since_last,customer history,0.6302,0.6587,True
+cust_count_1h,customer history,0.5583,0.5755,True
+cust_count_24h,customer history,0.5923,0.6127,True
+cust_count_7d,customer history,0.6182,0.6237,True
+cust_count_30d,customer history,0.6004,0.5696,True
+cust_amount_mean_30d,customer history,0.6099,0.5779,True
+cust_amount_std_30d,customer history,0.5905,0.5549,True
+cust_amount_vs_mean,customer history,0.5933,0.5478,True
+cust_amount_z,customer history,0.5788,0.5456,True
+card_seconds_since_last,card history,0.5813,0.5717,True
+card_count_1h,card history,0.5455,0.5551,True
+card_count_24h,card history,0.5734,0.5555,True
+card_count_7d,card history,0.5798,0.5494,True
+card_count_30d,card history,0.5799,0.5207,True
+card_amount_mean_30d,card history,0.6632,0.6405,True
+card_amount_std_30d,card history,0.6654,0.6007,True
+card_amount_vs_mean,card history,0.5972,0.542,True
+card_amount_z,card history,0.5995,0.5508,True
+cust_same_amount_30d,customer history,0.5605,0.5555,True
+first_seen_customer,first seen,0.5711,0.5096,True
+first_seen_card,first seen,0.5123,0.4982,False
+first_seen_card_address,first seen,0.5258,0.4971,False
+first_seen_card_email,first seen,0.5322,0.5033,False
+first_seen_customer_email,first seen,0.5902,0.5264,True
+first_seen_customer_device,first seen,0.5597,0.6398,True
+ProductCD,product and card,0.6611,0.6472,True
+card4,product and card,0.5272,0.5082,True
+card6,product and card,0.5869,0.6479,True
+card2,product and card,0.6921,0.6431,True
+card3,product and card,0.6466,0.619,True
+card5,product and card,0.646,0.6238,True
+addr1,product and card,0.6862,0.6382,True
+addr2,product and card,0.6449,0.6304,True
+dist1,product and card,0.5774,0.6093,True
+dist2,product and card,0.5573,0.5744,True
+P_emaildomain,email,0.6352,0.5509,True
+R_emaildomain,email,0.6731,0.6418,True
+same_email_domain,email,0.6449,0.6571,True
+M1,match flags,0.5674,0.6324,True
+M2,match flags,0.5733,0.6166,True
+M3,match flags,0.5737,0.6417,True
+M4,match flags,0.6941,0.6358,True
+M5,match flags,0.5516,0.5143,True
+M6,match flags,0.6091,0.6878,True
+M7,match flags,0.5457,0.6049,True
+M8,match flags,0.5459,0.6093,True
+M9,match flags,0.5458,0.6118,True
+C1,C counts,0.6689,0.6028,True
+C2,C counts,0.6793,0.6168,True
+C3,C counts,0.5037,0.501,False
+C4,C counts,0.6673,0.6969,True
+C5,C counts,0.6178,0.663,True
+C6,C counts,0.6357,0.5887,True
+C7,C counts,0.6524,0.6323,True
+C8,C counts,0.654,0.7021,True
+C9,C counts,0.611,0.6857,True
+C10,C counts,0.6469,0.6974,True
+C11,C counts,0.6566,0.587,True
+C12,C counts,0.6532,0.6554,True
+C13,C counts,0.6736,0.6137,True
+C14,C counts,0.6591,0.6235,True
+D1,D gaps,0.6235,0.6118,True
+D2,D gaps,0.6274,0.6319,True
+D1_minus_D2,D gaps,0.547,0.5871,True
+D3,D gaps,0.6334,0.6395,True
+D4,D gaps,0.6226,0.5578,True
+D1_minus_D4,D gaps,0.5963,0.5034,False
+D5,D gaps,0.6616,0.6689,True
+D6,D gaps,0.6322,0.6202,True
+D7,D gaps,0.6173,0.5993,True
+D8,D gaps,0.6385,0.6324,True
+D9,D gaps,0.61,0.6443,True
+D10,D gaps,0.6302,0.6028,True
+D1_minus_D10,D gaps,0.5989,0.5296,True
+D11,D gaps,0.5842,0.6481,True
+D1_minus_D11,D gaps,0.5801,0.6349,True
+D12,D gaps,0.6407,0.6206,True
+D13,D gaps,0.6183,0.6101,True
+D14,D gaps,0.6231,0.6243,True
+D15,D gaps,0.6347,0.5897,True
+D1_minus_D15,D gaps,0.5931,0.5096,True
+has_identity,identity,0.5949,0.6856,True
+DeviceType,identity,0.6147,0.692,True
+os_family,identity,0.5573,0.5233,True
+browser_family,identity,0.6284,0.6829,True
+id_01,identity,0.6244,0.6961,True
+id_02,identity,0.6204,0.6794,True
+id_03,identity,0.5945,0.6316,True
+id_04,identity,0.5939,0.6314,True
+id_05,identity,0.6126,0.6877,True
+id_06,identity,0.6137,0.6859,True
+id_07,identity,0.5055,0.5026,False
+id_08,identity,0.5072,0.5027,False
+id_09,identity,0.6015,0.6423,True
+id_10,identity,0.6016,0.6427,True
+id_11,identity,0.6051,0.6867,True
+id_12,identity,0.5982,0.6861,True
+id_13,identity,0.6161,0.6713,True
+id_14,identity,0.5426,0.4465,False
+id_15,identity,0.62,0.6917,True
+id_16,identity,0.6011,0.6806,True
+id_17,identity,0.6404,0.6846,True
+id_18,identity,0.5416,0.5766,True
+id_19,identity,0.6769,0.6246,True
+id_20,identity,0.6712,0.6313,True
+id_21,identity,0.5056,0.5098,True
+id_22,identity,0.5029,0.5126,True
+id_23,identity,0.5018,0.5071,True
+id_24,identity,0.5038,0.5115,True
+id_25,identity,0.5043,0.5121,True
+id_26,identity,0.506,0.5,False
+id_27,identity,0.5029,0.5126,True
+id_28,identity,0.6154,0.6937,True
+id_29,identity,0.6169,0.6939,True
+id_32,identity,0.5548,0.5068,True
+id_34,identity,0.5448,0.4886,False
+id_35,identity,0.6379,0.6897,True
+id_36,identity,0.6041,0.6825,True
+id_37,identity,0.6022,0.6881,True
+id_38,identity,0.6133,0.6858,True
+freq_card1,frequency,0.6672,0.6102,True
+freq_addr1,frequency,0.6914,0.6268,True
+freq_P_emaildomain,frequency,0.6343,0.5508,True
+freq_R_emaildomain,frequency,0.6729,0.6446,True
+freq_DeviceInfo,frequency,0.6062,0.64,True
+freq_id_33,frequency,0.5712,0.527,True
+missing_D,missing values,0.6613,0.6537,True
+missing_M,missing values,0.6448,0.6064,True
+missing_V,missing values,0.6689,0.6872,True
+missing_addr1,missing values,0.6235,0.6291,True
+missing_P_emaildomain,missing values,0.5128,0.5008,False
+missing_R_emaildomain,missing values,0.6179,0.6734,True
+missing_dist1,missing values,0.5652,0.6015,True
+V1,V columns,0.5654,0.6312,True
+V2,V columns,0.567,0.6331,True
+V5,V columns,0.5736,0.6376,True
+V7,V columns,0.5718,0.6313,True
+V8,V columns,0.5656,0.6321,True
+V10,V columns,0.5743,0.657,True
+V13,V columns,0.5862,0.6025,True
+V14,V columns,0.5107,0.4431,False
+V17,V columns,0.62,0.688,True
+V20,V columns,0.5388,0.4818,False
+V23,V columns,0.5379,0.5895,True
+V26,V columns,0.5211,0.4603,False
+V27,V columns,0.5111,0.4433,False
+V30,V columns,0.6477,0.6287,True
+V34,V columns,0.6382,0.6942,True
+V36,V columns,0.5932,0.5958,True
+V37,V columns,0.5807,0.5099,True
+V40,V columns,0.6325,0.6814,True
+V41,V columns,0.5443,0.4542,False
+V44,V columns,0.5932,0.5125,True
+V47,V columns,0.5728,0.4877,False
+V48,V columns,0.6512,0.6296,True
+V52,V columns,0.651,0.6987,True
+V54,V columns,0.5841,0.6102,True
+V56,V columns,0.5547,0.6155,True
+V59,V columns,0.6173,0.6865,True
+V62,V columns,0.557,0.4977,False
+V65,V columns,0.5053,0.4245,False
+V67,V columns,0.5477,0.6098,True
+V68,V columns,0.5055,0.4247,False
+V70,V columns,0.6428,0.62,True
+V76,V columns,0.5915,0.5887,True
+V77,V columns,0.5565,0.4975,False
+V80,V columns,0.6301,0.6895,True
+V82,V columns,0.5585,0.4936,False
+V86,V columns,0.5748,0.6432,True
+V88,V columns,0.5208,0.4344,False
+V89,V columns,0.521,0.4354,False
+V91,V columns,0.6558,0.6309,True
+V94,V columns,0.6547,0.7007,True
+V95,V columns,0.5821,0.5852,True
+V96,V columns,0.5509,0.528,True
+V98,V columns,0.5179,0.5199,True
+V100,V columns,0.5239,0.5152,True
+V103,V columns,0.5921,0.576,True
+V104,V columns,0.5071,0.507,True
+V105,V columns,0.5111,0.5198,True
+V108,V columns,0.5,0.5,False
+V109,V columns,0.5189,0.5122,True
+V111,V columns,0.5,0.5,False
+V114,V columns,0.5198,0.5175,True
+V115,V columns,0.5186,0.5192,True
+V117,V columns,0.5,0.5,False
+V118,V columns,0.5,0.5,False
+V120,V columns,0.5,0.5,False
+V121,V columns,0.5,0.5,False
+V123,V columns,0.5389,0.539,True
+V124,V columns,0.5352,0.5349,True
+V126,V columns,0.5846,0.5853,True
+V127,V columns,0.5724,0.5467,True
+V129,V columns,0.5244,0.5138,True
+V130,V columns,0.5588,0.5476,True
+V134,V columns,0.5938,0.5763,True
+V136,V columns,0.5227,0.5124,True
+V138,V columns,0.5517,0.4499,False
+V139,V columns,0.5891,0.5157,True
+V142,V columns,0.559,0.4596,False
+V146,V columns,0.5795,0.4984,False
+V156,V columns,0.6003,0.4906,False
+V160,V columns,0.5641,0.4604,False
+V162,V columns,0.5592,0.4603,False
+V167,V columns,0.6244,0.7006,True
+V169,V columns,0.5948,0.6862,True
+V170,V columns,0.6279,0.6997,True
+V173,V columns,0.592,0.6862,True
+V175,V columns,0.595,0.6864,True
+V180,V columns,0.6035,0.6921,True
+V181,V columns,0.5994,0.6911,True
+V184,V columns,0.6022,0.6914,True
+V188,V columns,0.6211,0.6966,True
+V197,V columns,0.6046,0.6891,True
+V202,V columns,0.6265,0.7003,True
+V203,V columns,0.6316,0.7006,True
+V205,V columns,0.5959,0.6842,True
+V209,V columns,0.5988,0.6858,True
+V210,V columns,0.5984,0.6851,True
+V211,V columns,0.6214,0.6992,True
+V214,V columns,0.5999,0.6915,True
+V219,V columns,0.6389,0.5927,True
+V220,V columns,0.5882,0.682,True
+V221,V columns,0.6386,0.6151,True
+V223,V columns,0.5779,0.668,True
+V228,V columns,0.6094,0.6831,True
+V234,V columns,0.6052,0.6886,True
+V237,V columns,0.5894,0.6782,True
+V238,V columns,0.5959,0.6889,True
+V240,V columns,0.5759,0.6718,True
+V244,V columns,0.6072,0.6836,True
+V250,V columns,0.6041,0.689,True
+V252,V columns,0.5897,0.6761,True
+V260,V columns,0.5882,0.6758,True
+V262,V columns,0.5943,0.6773,True
+V263,V columns,0.6229,0.5775,True
+V264,V columns,0.6453,0.602,True
+V266,V columns,0.5814,0.6709,True
+V271,V columns,0.5923,0.6844,True
+V273,V columns,0.6103,0.6844,True
+V275,V columns,0.6132,0.6853,True
+V279,V columns,0.5825,0.5829,True
+V281,V columns,0.5333,0.5442,True
+V282,V columns,0.603,0.6405,True
+V283,V columns,0.6213,0.6485,True
+V284,V columns,0.5254,0.5308,True
+V285,V columns,0.5186,0.4993,False
+V286,V columns,0.5008,0.4941,False
+V289,V columns,0.5404,0.5314,True
+V290,V columns,0.5455,0.5468,True
+V296,V columns,0.531,0.5195,True
+V297,V columns,0.5072,0.5122,True
+V298,V columns,0.5295,0.5212,True
+V299,V columns,0.5178,0.5213,True
+V300,V columns,0.509,0.5169,True
+V303,V columns,0.609,0.6912,True
+V305,V columns,0.5,0.5,False
+V306,V columns,0.5864,0.5846,True
+V307,V columns,0.5977,0.5644,True
+V309,V columns,0.5313,0.5251,True
+V310,V columns,0.5701,0.5498,True
+V313,V columns,0.5554,0.5329,True
+V314,V columns,0.5555,0.5391,True
+V320,V columns,0.5349,0.5202,True
+V322,V columns,0.5488,0.4869,False
+V323,V columns,0.5501,0.4774,False
+V325,V columns,0.5416,0.4451,False
+V328,V columns,0.5414,0.4405,False
+V329,V columns,0.5414,0.4407,False
+V332,V columns,0.5615,0.4815,False
+V335,V columns,0.5533,0.4474,False
+V338,V columns,0.5455,0.4551,False

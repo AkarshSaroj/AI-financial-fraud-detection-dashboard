@@ -1,0 +1,231 @@
+feature,group,gain_share
+C13,C counts,0.03617
+C4,C counts,0.03508
+V244,V columns,0.0266
+freq_card1,frequency,0.0251
+C1,C counts,0.02419
+C14,C counts,0.02259
+card2,product and card,0.02173
+D2,D gaps,0.02042
+freq_addr1,frequency,0.01796
+card_amount_mean_30d,card history,0.0177
+addr1,product and card,0.01672
+card_amount_std_30d,card history,0.0164
+amount_log,amount,0.01637
+card_count_30d,card history,0.01576
+V188,V columns,0.01509
+D15,D gaps,0.01489
+C8,C counts,0.01467
+C12,C counts,0.01447
+C2,C counts,0.01411
+card_amount_vs_mean,card history,0.01377
+C10,C counts,0.01331
+D1_minus_D10,D gaps,0.01299
+card_amount_z,card history,0.01295
+card_count_7d,card history,0.01237
+V283,V columns,0.01176
+V307,V columns,0.01161
+D1_minus_D15,D gaps,0.01139
+freq_P_emaildomain,frequency,0.01112
+D4,D gaps,0.01071
+C11,C counts,0.01061
+D3,D gaps,0.00978
+cust_amount_mean_30d,customer history,0.00957
+D1,D gaps,0.00949
+D10,D gaps,0.0094
+D8,D gaps,0.00934
+card5,product and card,0.00921
+V275,V columns,0.0091
+C6,C counts,0.00906
+card_seconds_since_last,card history,0.0088
+R_emaildomain,email,0.00878
+C7,C counts,0.00848
+V134,V columns,0.0077
+cust_seconds_since_last,customer history,0.00735
+P_emaildomain,email,0.00731
+amount_cents,amount,0.00714
+dist1,product and card,0.00712
+relative_hour,time,0.00707
+card_count_24h,card history,0.00707
+V44,V columns,0.00673
+cust_amount_std_30d,customer history,0.00663
+freq_DeviceInfo,frequency,0.00662
+V91,V columns,0.00612
+id_20,identity,0.00604
+M5,match flags,0.00601
+card6,product and card,0.00586
+id_02,identity,0.00568
+cust_amount_vs_mean,customer history,0.00566
+V70,V columns,0.00539
+D5,D gaps,0.00535
+V310,V columns,0.00492
+C5,C counts,0.00491
+M4,match flags,0.00488
+id_01,identity,0.00486
+freq_R_emaildomain,frequency,0.0048
+C9,C counts,0.0048
+V67,V columns,0.00471
+V313,V columns,0.00467
+V30,V columns,0.00453
+V279,V columns,0.00448
+D1_minus_D2,D gaps,0.00442
+V314,V columns,0.00434
+ProductCD,product and card,0.00427
+V306,V columns,0.0042
+D1_minus_D11,D gaps,0.00407
+freq_id_33,frequency,0.00387
+id_19,identity,0.00382
+relative_weekday,time,0.0038
+V281,V columns,0.00363
+V54,V columns,0.00353
+id_17,identity,0.00348
+V282,V columns,0.00341
+D11,D gaps,0.00339
+V103,V columns,0.00339
+cust_amount_z,customer history,0.00328
+M6,match flags,0.00322
+V13,V columns,0.00308
+V86,V columns,0.00301
+V130,V columns,0.003
+V56,V columns,0.00294
+id_13,identity,0.00293
+V264,V columns,0.0029
+id_05,identity,0.0029
+same_email_domain,email,0.00282
+V219,V columns,0.00282
+dist2,product and card,0.00279
+V211,V columns,0.00276
+id_06,identity,0.00269
+missing_D,missing values,0.00267
+V209,V columns,0.00266
+cust_count_7d,customer history,0.00265
+V228,V columns,0.00261
+card3,product and card,0.00258
+D12,D gaps,0.00257
+missing_V,missing values,0.00252
+V273,V columns,0.0025
+V139,V columns,0.00248
+V127,V columns,0.00239
+V76,V columns,0.00235
+cust_count_30d,customer history,0.00232
+V48,V columns,0.00217
+D6,D gaps,0.0021
+V126,V columns,0.002
+V36,V columns,0.00196
+M3,match flags,0.00195
+V96,V columns,0.00193
+D14,D gaps,0.00188
+V320,V columns,0.00187
+D9,D gaps,0.00184
+card_count_1h,card history,0.00179
+D13,D gaps,0.00173
+browser_family,identity,0.0017
+D7,D gaps,0.00163
+id_38,identity,0.00157
+V37,V columns,0.00155
+V271,V columns,0.00152
+V250,V columns,0.0015
+V309,V columns,0.00149
+V262,V columns,0.00148
+V289,V columns,0.00147
+V296,V columns,0.00146
+V203,V columns,0.00141
+id_12,identity,0.00137
+id_18,identity,0.00134
+V266,V columns,0.00132
+missing_M,missing values,0.00129
+V34,V columns,0.00129
+DeviceType,identity,0.00122
+V221,V columns,0.0012
+card4,product and card,0.00116
+V52,V columns,0.00113
+id_09,identity,0.00108
+V124,V columns,0.00107
+V263,V columns,0.00104
+V94,V columns,0.00103
+id_32,identity,0.001
+V5,V columns,0.00098
+V197,V columns,0.00098
+cust_same_amount_30d,customer history,0.00097
+V205,V columns,0.00096
+V23,V columns,0.00096
+os_family,identity,0.00093
+V129,V columns,0.0009
+V210,V columns,0.00089
+V223,V columns,0.00089
+M8,match flags,0.00088
+cust_count_24h,customer history,0.00087
+V59,V columns,0.00085
+M9,match flags,0.00083
+id_03,identity,0.00081
+V136,V columns,0.0008
+V298,V columns,0.00078
+M2,match flags,0.00075
+V40,V columns,0.00073
+amount_over_2_decimals,amount,0.00072
+V202,V columns,0.0007
+V175,V columns,0.0007
+M7,match flags,0.00066
+V10,V columns,0.00063
+V234,V columns,0.00061
+V170,V columns,0.00059
+first_seen_customer_device,first seen,0.00058
+V260,V columns,0.00056
+V180,V columns,0.00055
+V100,V columns,0.00054
+V173,V columns,0.00054
+V80,V columns,0.00053
+V252,V columns,0.00051
+V214,V columns,0.00049
+V290,V columns,0.00047
+addr2,product and card,0.00047
+id_35,identity,0.00044
+id_15,identity,0.00042
+V238,V columns,0.00042
+missing_addr1,missing values,0.00042
+cust_count_1h,customer history,0.00041
+V237,V columns,0.0004
+V7,V columns,0.0004
+id_36,identity,0.00039
+V167,V columns,0.00038
+id_37,identity,0.00036
+V303,V columns,0.00035
+id_04,identity,0.00034
+id_11,identity,0.00034
+V300,V columns,0.00034
+V284,V columns,0.00033
+V299,V columns,0.00031
+V95,V columns,0.0003
+V123,V columns,0.0003
+V105,V columns,0.00028
+id_21,identity,0.00027
+V169,V columns,0.00025
+missing_R_emaildomain,missing values,0.00024
+V17,V columns,0.00024
+V98,V columns,0.00022
+V220,V columns,0.00022
+V2,V columns,0.0002
+id_16,identity,0.0002
+V184,V columns,0.0002
+V181,V columns,0.00017
+V115,V columns,0.00015
+id_28,identity,0.00015
+id_25,identity,0.00015
+V8,V columns,0.00015
+V109,V columns,0.00013
+first_seen_customer_email,first seen,0.00013
+id_10,identity,0.00011
+V297,V columns,0.0001
+id_24,identity,9e-05
+id_29,identity,8e-05
+id_22,identity,7e-05
+missing_dist1,missing values,6e-05
+V104,V columns,6e-05
+has_identity,identity,5e-05
+M1,match flags,4e-05
+id_23,identity,3e-05
+first_seen_customer,first seen,3e-05
+id_27,identity,1e-05
+V240,V columns,1e-05
+V1,V columns,0.0
+V114,V columns,0.0

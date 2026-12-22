@@ -18,9 +18,14 @@ otp:
   genuine_abandon_rate: 0.05          # genuine customers who give up at the OTP step
   fraud_stopped_rate: 0.85            # fraud attempts the OTP step stops
 
+review:
+  fraud_caught_rate: 0.80             # fraud an analyst recognises and stops
+  genuine_wrongly_blocked_rate: 0.02  # genuine payments an analyst wrongly declines
+
 limits:
   review_capacity_share: 0.01         # manual reviews per day, as a share of daily transactions
-  genuine_interruption_cap: 0.02      # max share of genuine transactions blocked or challenged
+  genuine_interruption_cap: 0.02      # max share of genuine transactions sent to OTP or blocked
+  interruption_target: 0.018          # aimed for on validation, leaving room for drift below the cap
 
 # Time split of the labelled file, in relative days (day 1 = first day in the data, inclusive).
 # Gaps keep a distance between periods, because fraud is confirmed some time after it happens.

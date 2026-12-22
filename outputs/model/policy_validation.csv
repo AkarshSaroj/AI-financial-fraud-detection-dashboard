@@ -1,0 +1,7 @@
+policy,cost_lakh_inr,genuine_interruption_pct,approve_pct,otp_pct,block_pct,review_pct
+Approve everything,400.326,0.0,100.0,0.0,0.0,0.0
+"Model, cost-based (recommended)",143.542,1.799,95.208,1.703,2.101,0.987
+"Model, one fixed cut-off",198.446,1.799,95.15,3.862,0.0,0.987
+"Rules, cost-based",299.024,1.8,97.023,1.99,0.0,0.987
+"Rules, one fixed cut-off",361.287,1.798,96.658,2.355,0.0,0.987
+"Logistic regression, cost-based",193.934,1.799,95.782,1.824,1.407,0.987

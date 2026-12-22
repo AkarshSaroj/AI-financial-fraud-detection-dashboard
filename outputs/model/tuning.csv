@@ -1,0 +1,6 @@
+settings,mean_pr_auc,fold_1,fold_2,fold_3,trees
+large trees,0.5969,0.6278,0.6211,0.5418,1139
+medium trees,0.5913,0.6315,0.6118,0.5305,554
+"medium, fewer features",0.5894,0.6183,0.6167,0.5331,427
+small trees,0.588,0.6165,0.6139,0.5337,804
+"large, cautious",0.5827,0.6118,0.612,0.5244,563

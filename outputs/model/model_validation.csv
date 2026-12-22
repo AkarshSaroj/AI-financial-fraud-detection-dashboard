@@ -1,0 +1,11 @@
+measure,LightGBM
+transactions,65528.0
+fraud,2463.0
+fraud_rate,0.0376
+pr_auc,0.6036
+roc_auc,0.9268
+precision_at_capacity,0.8501
+recall_at_capacity,0.2233
+value_caught_at_capacity,0.1386
+recall_at_interruption_cap,0.592
+value_caught_ranked_by_value,0.427
