@@ -50,3 +50,8 @@ case_summaries:
   false_alarms: 30    # genuine payments that were flagged, highest probability first (the label picks the case,
                       # but is never shown to the AI)
   cases_per_request: 5
+
+# Weekly cut-off reset (step 9). Designed AFTER the test showed the 2% cap was missed, so it is a what-if only.
+# One design was chosen before running it; no other version was tried.
+weekly_reset:
+  look_back_days: 28        # scores from the 28 days before each week; no fraud labels are used

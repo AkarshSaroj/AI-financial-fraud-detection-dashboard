@@ -54,10 +54,21 @@ Genuine interruption was **2.28%, above the 2% cap**. The cut-off was aimed at 1
 that was not enough. The fixed cut-off and the cost-based rules went over as well. Logistic regression (1.98%) and the simple rules
 stayed under. The recommended policy was above 2% in every week of the test.
 
-A fixed cut-off cannot guarantee a cap when payments change over time. In use, the cut-off should be adjusted often, for
-example weekly, using the share of recent payments interrupted, which is known without waiting for fraud labels. This has
-**not** been tested here, because fixing it on the test period would make the result unreliable. The rules policy it is
-compared with interrupted a similar share (2.20%), so the cost advantage does not come from interrupting more people.
+The rules policy it is compared with interrupted a similar share (2.20%), so the cost advantage does not come from
+interrupting more people.
+
+**Would resetting the cut-off every week have fixed it? Not fully.** This what-if was designed *after* seeing the miss, so
+it does not replace the headline. One design was fixed in advance and run once: before each week, the cut-off is set again
+using only the scores of the previous 28 days, with no fraud labels.
+
+| | Genuine payments interrupted | Simulated cost, Rs lakh |
+|---|---:|---:|
+| Fixed cut-off (headline) | 2.28% | 197.8 |
+| Reset weekly (what-if) | 2.16% | 199.4 |
+
+It helped a little and cost Rs 1.6 lakh more, but only one of the five test weeks came in under 2%. A likely reason is that
+the model is too confident at high probabilities, so estimates made from scores alone count too few genuine customers. A
+live version would also need a wider safety margin, and recalibration as fraud reports arrive. Neither has been tested.
 
 ## What if our assumptions are wrong?
 

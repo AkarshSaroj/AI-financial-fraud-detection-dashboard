@@ -1,0 +1,13 @@
+test_week,days,policy,cutoff_rs,genuine_interruption_pct,cost_lakh_inr
+1,153-159,fixed cut-off (headline),3008.694,2.113,43.097
+1,153-159,reset weekly (what-if),3075.013,2.059,43.145
+2,160-166,fixed cut-off (headline),3008.694,2.39,42.709
+2,160-166,reset weekly (what-if),3089.082,2.335,42.909
+3,167-173,fixed cut-off (headline),3008.694,2.057,47.568
+3,167-173,reset weekly (what-if),3194.242,1.915,48.436
+4,174-180,fixed cut-off (headline),3008.694,2.361,48.098
+4,174-180,reset weekly (what-if),3293.252,2.162,48.464
+5,181-182,fixed cut-off (headline),3008.694,3.046,16.297
+5,181-182,reset weekly (what-if),3407.631,2.817,16.412
+all,153-182,fixed cut-off (headline),,2.278,197.769
+all,153-182,reset weekly (what-if),,2.162,199.367
