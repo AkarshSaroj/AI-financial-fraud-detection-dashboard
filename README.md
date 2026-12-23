@@ -8,6 +8,10 @@ targets**: it interrupted 2.28% of genuine customers, against a limit of 2%.
 [IEEE-CIS Kaggle competition](https://www.kaggle.com/competitions/ieee-fraud-detection). Costs are placeholder
 assumptions, so every rupee figure is simulated.*
 
+**Live Tableau dashboards:** [Fraud overview](https://public.tableau.com/app/profile/akarsh.saroj/viz/Zuvopay_fraud_dashboards/Fraudoverview) ·
+[Model and policy performance](https://public.tableau.com/app/profile/akarsh.saroj/viz/Zuvopay_fraud_dashboards/Modelandpolicyperformance) ·
+[Review operations](https://public.tableau.com/app/profile/akarsh.saroj/viz/Zuvopay_fraud_dashboards/Reviewoperations)
+
 **Start here:** [deck](docs/Zuvopay_fraud_deck.pptx) ·
 [Tableau workbook](outputs/tableau/Zuvopay_fraud_dashboards.twbx) ·
 [model results](outputs/model_results.md) · [decision policy](outputs/decision_policy.md) ·

@@ -47,4 +47,10 @@ reviewed them yet.
 - Many notes repeat the facts closely, and the suggested checks are general. A few use labels such as "R1", which an analyst
   would not know.
 
+It then read 10 more (random, spread over the three groups):
+
+- Numbers and actions: all correct. No masked field was given a meaning.
+- 5 of the 10 left out a stronger reason and gave a weaker one instead. The checks do not catch this.
+- 1 said the customer's history was unknown, although the facts show no payments in the last 30 days.
+
 **Not measured:** whether the notes save analysts time or improve decisions.
