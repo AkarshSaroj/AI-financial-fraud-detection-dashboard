@@ -1,5 +1,5 @@
 check,value
-frozen_commit,eb5c372
+frozen_commit,4d102c2
 expected_fraud,3194.9
 actual_fraud,2994
 brier,0.0226

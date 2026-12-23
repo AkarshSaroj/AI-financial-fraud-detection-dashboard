@@ -3,7 +3,7 @@
 Real card transactions from Vesta (IEEE-CIS), framed for the fictional company "Zuvopay".
 Final test: **85,430 payments over 30 days (days 153-182), 2,994 fraud (3.50%)**.
 
-**The final test was scored once.** Features, settings, calibration and cut-offs were committed first (`eb5c372`), the
+**The final test was scored once.** Features, settings, calibration and cut-offs were committed first (`4d102c2`), the
 script checks that nothing changed since, and nothing was tuned afterwards.
 
 ## Did it meet the targets we set beforehand?
