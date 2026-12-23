@@ -23,3 +23,6 @@ models/
 
 # Personal notes (resume, interview prep)
 private/
+
+# Tableau recovery files
+*.twbr

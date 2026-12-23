@@ -33,8 +33,8 @@ Final test: 85,430 payments over 30 days, scored once, after everything was fixe
 - **82% of the riskiest 1%** of payments were fraud, against 25% for rules.
 - **It works on new customers** (PR-AUC 0.537) and on a customer's first fraud (0.509), not only on repeats.
 - **Simple models do well too.** Logistic regression reached 0.445. The customer-history features I built added almost nothing.
-- **Why the 2% limit was missed:** the cut-off held on earlier weeks, then slipped. Score drift stayed very low, so a
-  drift alarm would not have caught it. Resetting the cut-off weekly, a test designed after the miss, only got it to 2.16%.
+- **About the missed 2% limit:** the cut-off gave 1.80% on the validation period, then 2.28% on the test. I have not
+  proven why. Score drift stayed very low, so a drift alarm would not have caught it. Resetting the cut-off weekly, a test designed after the miss, only got it to 2.16%.
 
 ![Simulated cost by policy](outputs/figures/policy_01_cost.png)
 

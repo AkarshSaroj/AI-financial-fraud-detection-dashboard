@@ -242,11 +242,12 @@ ch.value_axis.tick_labels.number_format, ch.value_axis.tick_labels.number_format
 ch.value_axis.major_gridlines.format.line.color.rgb = LGREY
 for ser, c in zip(ch.plots[0].series, (ORANGE, INK2)):
     ser.format.line.color.rgb, ser.format.line.width, ser.smooth = c, Pt(2.5), False
+val = pd.read_csv(OUTPUTS / "model" / "policy_validation.csv").set_index("policy").loc["Model, cost-based (recommended)", "genuine_interruption_pct"]
 top_drift = drift[drift.feature.str.startswith("model score")].psi.max()
 fix, what = reset.loc["fixed cut-off (headline)"], reset.loc["reset weekly (what-if)"]
 bullets(s, MARGIN + Inches(7.4), Inches(1.95), Inches(4.8), Inches(4.7), [
-    f"The limit held when we set the cut-off, then slipped. Rules had the same problem ({rules.genuine_interruption_pct:.2f}%).",
-    f"Score drift stayed very low (PSI at most {top_drift:.3f}), so a drift alarm would not have caught it.",
+    f"The cut-off gave {val:.2f}% on the validation period. Cost-based rules also went over on the test ({rules.genuine_interruption_pct:.2f}%).",
+    f"Score drift stayed very low (PSI at most {top_drift:.3f}), so a drift alarm would not have caught it. The exact cause is not proven.",
     f"What-if, designed after the miss: resetting the cut-off weekly gives {what.genuine_interruption_pct:.2f}%. Better, but still a miss, and Rs {what.cost_lakh_inr - fix.cost_lakh_inr:.1f} lakh dearer.",
     "A wider safety margin and regular recalibration are the next things to test."], size=16)
 source(s, "days 103-182. The last week has only 3 days")

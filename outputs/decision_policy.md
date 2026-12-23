@@ -52,7 +52,7 @@ extra placeholders added in this step.
 
 Genuine interruption was **2.28%, above the 2% cap**. The cut-off was aimed at 1.8% on validation to leave room, and
 that was not enough. The fixed cut-off and the cost-based rules went over as well. Logistic regression (1.98%) and the simple rules
-stayed under. The recommended policy was above 2% in every week of the test.
+stayed under. The recommended policy was above 2% in every week of the test, counting weeks from day 153. (The monitoring chart counts from day 103, so its week 10 sits just under 2%.)
 
 The rules policy it is compared with interrupted a similar share (2.20%), so the cost advantage does not come from
 interrupting more people.
